@@ -1,0 +1,29 @@
+name: stocks-env
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1
+  - numpy
+  - pandas
+  - scipy
+  - statsmodels
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - plotly
+  - jupyterlab
+  - pytest
+  - fastapi
+  - uvicorn
+  - httpx
+  - pip
+  - pip:
+    - yfinance
+    - pandas-datareader
